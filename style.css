@@ -122,3 +122,6 @@ body.search-results{display:block!important;grid-template-columns:none!important
 
 /* Full featured headline at 75% of its original size. */
 .hero-story h1{font-size:clamp(24px,3vw,40.5px)}@media(max-width:760px){.hero-story h1{font-size:26.25px}}body.font-large .hero-story h1{font-size:clamp(27.75px,3.45vw,46.5px)}body.font-small .hero-story h1{font-size:clamp(21px,2.625vw,35.25px)}
+
+/* Categories in the featured story wrap naturally on smaller screens. */
+.hero-categories{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:13px}.hero-story .hero-categories .kicker{margin:0}
